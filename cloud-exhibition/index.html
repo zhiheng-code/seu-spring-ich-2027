@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1c100d">
+  <meta name="description" content="烟火年味 · 南北非遗云端微展厅。循南北年俗、民间口述与潮汕英歌舞，走进春节的烟火人间。">
+  <title>烟火年味 · 南北非遗云端微展厅</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/seal.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M20 12H5m6 6-6-6 6-6"/></symbol>
+    <symbol id="i-diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="i-split" viewBox="0 0 24 24"><path d="M8 7 3 12l5 5m8-10 5 5-5 5m-4-5H3m18 0h-9"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-stamp" viewBox="0 0 24 24"><path d="M4 20h16M4 17v-2a2 2 0 0 1 2-2h3.5c1-3-1-4-1-7a3.5 3.5 0 0 1 7 0c0 3-2 4-1 7H18a2 2 0 0 1 2 2v2z"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="i-drum" viewBox="0 0 24 24"><ellipse cx="12" cy="10" rx="7" ry="3"/><path d="M5 10v6a7 3 0 0 0 14 0v-6m-11 3 2 5m4-5 2 5M9 4l7 6m1-6-3 2"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+  </svg>
+  <a class="skip" href="#main">跳至展览正文</a>
+  <div class="site-header">
+    <div class="scroll-progress" aria-hidden="true"><span id="page-progress"></span></div>
+    <header class="nav-shell wrap">
+      <a href="#guide" class="wordmark">
+        <img src="./assets/seal.svg" alt="" width="34" height="34">
+        <span>数智焕新非遗<span class="wordmark-detail"> · 云端微展厅</span></span>
+      </a>
+      <nav class="main-nav" aria-label="展厅主导航">
+        <a href="#guide" aria-current="location">导览</a>
+        <a href="#collection">南北图集</a>
+        <a href="#interview">口述访谈</a>
+        <a href="#theater">影像剧场</a>
+      </nav>
+      <div class="stamp-wrap">
+        <button id="stamp-toggle" class="stamp-toggle" type="button" aria-expanded="false" aria-controls="stamp-panel"><svg aria-hidden="true"><use href="#i-stamp"/></svg>观展印记 <strong id="stamp-count" aria-live="polite">0/4</strong></button>
+        <div class="stamp-panel" id="stamp-panel" hidden>
+          <div class="stamp-heading"><div><h2>观展印记</h2></div><button id="stamp-close" class="icon-button" type="button" aria-label="关闭印记清单"><svg><use href="#i-close"/></svg></button></div>
+          <p>完成以下四项互动，即可集齐印记。</p>
+          <ul>
+            <li><a href="#collection" data-jump="curtain"><span class="stamp-sign" aria-hidden="true">对</span><span><b>同屏</b><small>拖动南北对比卷轴</small></span><span class="stamp-status" data-stamp="curtain">待完成</span></a></li>
+            <li><a href="#gallery" data-jump="gallery"><span class="stamp-sign" aria-hidden="true">观</span><span><b>图集</b><small>打开任意一件展品</small></span><span class="stamp-status" data-stamp="gallery">待完成</span></a></li>
+            <li><a href="#interview"><span class="stamp-sign" aria-hidden="true">听</span><span><b>访谈</b><small>切换一段口述实录</small></span><span class="stamp-status" data-stamp="interview">待完成</span></a></li>
+            <li><a href="#theater"><span class="stamp-sign" aria-hidden="true">映</span><span><b>剧场</b><small>播放影像或选择章节</small></span><span class="stamp-status" data-stamp="video">待完成</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+  </div>
+  <main id="main">
+    <section class="hero" id="guide" aria-labelledby="hero-title">
+      <div class="hero-depth" aria-hidden="true">
+        <img src="./assets/south-custom.jpg" width="1956" height="1080" fetchpriority="high" alt="">
+      </div>
+      <div class="hero-copy">
+        <p class="edition">2027 寒假社会实践 · 数字展示小样</p>
+        <h1 id="hero-title">
+          <span class="brush"><img src="./assets/title-paper.svg" width="1066" height="304" alt="烟火年味"><span class="seal" aria-hidden="true">新春</span></span>
+          <span class="sr-only"> · </span><span class="subtitle">南北非遗云端微展厅</span>
+        </h1>
+        <p class="lead">以「春节」与「中餐」双非遗为脉络，<wbr>串联南北年俗影像、<br class="lead-break">民间口述记忆与活态舞韵，探索可漫游、可交互的青年数字展陈。</p>
+        <div class="hero-actions">
+          <a class="primary" href="#collection">步入展厅 <svg><use href="#i-down"/></svg></a>
+          <a href="#theater"><svg><use href="#i-play"/></svg> 直达影像</a>
+        </div>
+      </div>
+      <div class="hero-bottom wrap">
+        <span>东南大学新生学院</span>
+        <a class="scroll-cue" href="#collection" aria-label="向下浏览南北图集"></a>
+        <button id="hero-zoom" type="button" aria-label="放大古庙灯阵">古庙灯阵 <svg><use href="#i-expand"/></svg></button>
+      </div>
+    </section>
+
+    <section class="collection wrap" id="collection" aria-labelledby="collection-title">
+      <header class="collection-head" data-reveal>
+        <div><p class="eyebrow">南北图集</p><h2 id="collection-title">南北同春</h2></div>
+        <div class="pair-controls" role="group" aria-label="选择对览主题">
+          <button class="pair-button is-active" data-pair="custom" aria-pressed="true">年俗对览</button>
+          <button class="pair-button" data-pair="food" aria-pressed="false">美食对览</button>
+        </div>
+      </header>
+      <div class="scroll-work" data-reveal>
+        <div class="curtain" id="curtain">
+          <div class="curtain-pair" data-photos="custom" aria-hidden="false">
+            <img src="./assets/south-custom.jpg" width="1956" height="1080" alt="南方古庙前提灯祈年的人群">
+            <div class="curtain-north"><img src="./assets/ansai-drums.jpg" alt="安塞黄土坡上手持红绸的腰鼓队" width="1280" height="960"></div>
+          </div>
+          <div class="curtain-pair is-off" data-photos="food" aria-hidden="true">
+            <img src="./assets/reunion-feast.jpg" width="1540" height="850" alt="鸡、鱼、烧肉和汤摆满团圆桌">
+            <div class="curtain-north"><img src="./assets/handmade-jiaozi.jpg" width="1920" height="1280" alt="笼屉上排列的手工饺子"></div>
+          </div>
+          <div class="labels" aria-live="polite">
+            <span>北<i></i><b id="north-name">黄土腰鼓</b></span>
+            <span>南<i></i><b id="south-name">古庙灯阵</b></span>
+          </div>
+          <span class="curtain-line" aria-hidden="true"></span>
+          <div class="curtain-handle" id="curtain-handle" role="slider" tabindex="0" aria-label="南北图像分界线" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+            <svg><use href="#i-split"/></svg>
+          </div>
+        </div>
+        <p class="curtain-hint"><svg><use href="#i-split"/></svg>左右拖动卷轴，细看南北<span> · 也可使用方向键</span></p>
+      </div>
+
+      <div id="gallery" aria-labelledby="gallery-title" role="region">
+        <div class="gallery-head" data-reveal>
+          <h3 id="gallery-title">年味拾影</h3>
+          <div class="filters" role="group" aria-label="地域筛选">
+            <button class="filter is-active" data-filter="all" aria-pressed="true">全部</button>
+            <button class="filter" data-filter="north" aria-pressed="false">北方年味</button>
+            <button class="filter" data-filter="south" aria-pressed="false">南方年味</button>
+          </div>
+          <span class="sr-only" id="filter-count" aria-live="polite">共 4 件展品</span>
+        </div>
+        <div class="exhibits">
+          <article class="exhibit" data-region="north" data-reveal>
+            <button class="exhibit-open" aria-label="放大展品：黄土腰鼓 · 喧闹社火">
+              <span class="exhibit-image"><img src="./assets/ansai-drums.jpg" width="1280" height="960" alt="陕北安塞窑洞前的腰鼓队" loading="lazy" data-parallax="0.042"></span>
+              <svg aria-hidden="true"><use href="#i-expand"/></svg>
+            </button>
+            <div class="exhibit-info">
+              <span class="region">北方 · 年俗</span>
+              <h3>黄土腰鼓 · 喧闹社火</h3>
+              <p>陕北安塞的黄土坡上，腰鼓系在身前，红绸随鼓槌扬起。鼓点一起，脚下的步子也跟着紧了。</p>
+              <small class="credit">Fanghong</small>
+            </div>
+          </article>
+          <article class="exhibit" data-region="south" data-reveal>
+            <button class="exhibit-open" aria-label="放大展品：岁朝丰筵 · 南味年菜">
+              <span class="exhibit-image"><img src="./assets/reunion-feast.jpg" width="1540" height="850" alt="圆桌上丰盛的团年饭" loading="lazy" data-parallax="0.072"></span>
+              <svg aria-hidden="true"><use href="#i-expand"/></svg>
+            </button>
+            <div class="exhibit-info">
+              <span class="region">南方 · 美食</span>
+              <h3>岁朝丰筵 · 南味年菜</h3>
+              <p>讲究色泽、火候与好彩头，从年糕、腊味到汤圆，将风物与家常礼俗端上团圆桌。</p>
+              <small class="credit">Peachyeung316</small>
+            </div>
+          </article>
+          <article class="exhibit" data-region="north" data-reveal>
+            <button class="exhibit-open" aria-label="放大展品：团圆饺子 · 更岁交子">
+              <span class="exhibit-image"><img src="./assets/handmade-jiaozi.jpg" width="1920" height="1280" alt="笼屉上摆满手工捏褶的饺子" loading="lazy" data-parallax="0.065"></span>
+              <svg aria-hidden="true"><use href="#i-expand"/></svg>
+            </button>
+            <div class="exhibit-info">
+              <span class="region">北方 · 美食</span>
+              <h3>团圆饺子 · 更岁交子</h3>
+              <p>北方除夕合家擀皮包饺，取“更岁交子”与形似元宝之意，把团圆与祈福包进面皮里。</p>
+              <small class="credit">Emcc83</small>
+            </div>
+          </article>
+          <article class="exhibit" data-region="south" data-reveal>
+            <button class="exhibit-open" aria-label="放大展品：古庙灯阵 · 烟火祈年">
+              <span class="exhibit-image"><img src="./assets/south-custom.jpg" width="1956" height="1080" alt="古庙前提灯巡游的人群" loading="lazy" data-parallax="0.033"></span>
+              <svg aria-hidden="true"><use href="#i-expand"/></svg>
+            </button>
+            <div class="exhibit-info">
+              <span class="region">南方 · 年俗</span>
+              <h3>古庙灯阵 · 烟火祈年</h3>
+              <p>南方宗祠古庙夜幕下灯笼流光，人群提灯巡游，祈求阖家平安、风调雨顺。</p>
+              <small class="credit">团队素材包</small>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="interview" id="interview" aria-labelledby="interview-title">
+      <div class="wrap oral-layout" data-reveal>
+        <div class="oral-nav">
+          <p class="eyebrow">口述访谈</p>
+          <h2 id="interview-title">乡音里的年</h2>
+          <div class="oral-tabs" role="tablist" aria-label="选择一段实录" aria-orientation="vertical">
+            <button id="tab-rice" role="tab" aria-selected="true" aria-controls="oral-rice" class="oral-tab is-active">江西庙会<span>现打年糕</span></button>
+            <button id="tab-drum" role="tab" tabindex="-1" aria-selected="false" aria-controls="oral-drum" class="oral-tab">凤阳花鼓<span>鼓声与劲儿</span></button>
+          </div>
+        </div>
+        <div class="oral-text">
+          <article role="tabpanel" id="oral-rice" aria-labelledby="tab-rice" tabindex="0" class="oral-panel">
+            <div class="oral-meta"><span aria-hidden="true">“</span>口述实录 01 · 142字</div>
+            <figure class="testimony">
+                <blockquote><p>“我们这儿过年要打年糕、做腊味、包汤圆。庙会上卖得最好的就是现打的年糕，蒸好趁热切一块，蘸红糖或者夹咸菜。还有祭祖，摆鸡、鱼、猪肉、年糕，不能少。老话说‘年年高’，年糕吃了图个吉利。以前家家自己磨米，现在年轻人图省事买现成的，但庙会上现打的，大家还是爱看、爱买。”</p></blockquote>
+                <figcaption>——江西庙会上一老人</figcaption>
+              </figure>
+            <div class="oral-tools">
+              <div class="terms">
+                <div class="term-labels"><span>民俗词签</span>
+                  <button class="term" aria-expanded="false" aria-controls="rice-term-0">年年高<svg><use href="#i-chevron"/></svg></button>
+                  <button class="term" aria-expanded="false" aria-controls="rice-term-1">祭祖礼俗<svg><use href="#i-chevron"/></svg></button>
+                </div>
+                <div class="meaning" aria-hidden="true" id="rice-term-0"><div><p>「糕」谐音「高」，新年吃年糕，寄托着日子一年好过一年的心愿。</p></div></div>
+                <div class="meaning" aria-hidden="true" id="rice-term-1"><div><p>老人回忆中，祭桌上少不了鸡、鱼、猪肉和年糕。一家人借年节祭祖，追思先人。</p></div></div>
+              </div>
+            </div>
+          </article>
+          <article role="tabpanel" id="oral-drum" aria-labelledby="tab-drum" tabindex="0" class="oral-panel" hidden>
+            <div class="oral-meta"><span aria-hidden="true">“</span>口述实录 02 · 135字</div>
+            <figure class="testimony">
+                <blockquote><p>“外行看热闹，内行看门道。我们这是左手持鼓、右手拿鼓条，边敲边扭边走。鼓点不能乱，唱词不能掉，步子还得跟锣鼓合上。像那个扭步、碎步、转身，身上得有那股劲儿。刚开始练，手忙脚乱，鼓条打到自己手上是常事。老艺人说‘鼓一响，人就得活’，不能站那儿死敲。”</p></blockquote>
+                <figcaption>——安徽凤阳花鼓表演者</figcaption>
+              </figure>
+            <div class="oral-tools">
+              <div class="terms">
+                <div class="term-labels"><span>民俗词签</span>
+                  <button class="term" aria-expanded="false" aria-controls="drum-term-0">鼓点合拍<svg><use href="#i-chevron"/></svg></button>
+                </div>
+                <div class="meaning" aria-hidden="true" id="drum-term-0"><div><p>表演者用鼓点配合唱词和步法，扭步、碎步、转身都要与锣鼓节奏对齐。</p></div></div>
+              </div>
+              <div class="drum-station">
+                <button id="drum-play" class="drum-button" aria-label="击鼓听韵">
+                  <span class="ripples" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <svg><use href="#i-drum"/></svg><span>击鼓听韵</span>
+                </button>
+                <small id="drum-status" role="status">合成鼓点试音</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="theater" id="theater" aria-labelledby="theater-title">
+      <div class="wrap">
+        <header data-reveal>
+          <p class="eyebrow">影像剧场</p>
+          <h2 id="theater-title">潮汕英歌舞</h2>
+          <p>潮汕英歌舞被誉为“中华战舞”，融合南派武术、戏剧脸谱与锣鼓节奏，常见前棚、中棚、后棚递进阵式。</p>
+        </header>
+        <div class="cinema" data-reveal>
+          <div class="screen">
+            <video id="yingge" controls preload="metadata" playsinline webkit-playsinline x5-playsinline poster="./assets/yingge-poster.jpg" aria-label="潮汕英歌舞影像">
+              <source src="./assets/yingge.mp4" type="video/mp4">
+              <a href="./assets/yingge.mp4">打开英歌舞影片</a>
+            </video>
+            <span class="chapter-toast" id="chapter-toast" role="status"></span>
+          </div>
+          <p id="video-status" role="status" hidden></p>
+          <div class="chapters" role="group" aria-label="选择影像章节">
+            <div class="track" aria-hidden="true"><span id="video-progress"></span></div>
+            <span class="node" aria-hidden="true"></span>
+            <button class="chapter is-active" data-time="0" aria-current="true"><time>00:00</time><span>开场<span class="separator"> · </span><br class="phone-break">不武不英歌</span></button>
+            <button class="chapter" data-time="14"><time>00:14</time><span>梁山好汉<br class="phone-break">亮相</span></button>
+            <button class="chapter" data-time="88"><time>01:28</time><span>锣鼓阵式<br class="phone-break">齐舞</span></button>
+            <button class="chapter" data-time="115"><time>01:55</time><span>航拍<br class="phone-break">前/中/后棚</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="future wrap" aria-labelledby="future-title">
+      <div data-reveal>
+        <p class="eyebrow">完整展厅 · 拓展构想</p>
+        <h2 id="future-title">数字展厅演进路线</h2>
+        <ol class="roadmap">
+          <li><span>阶段 01 · 当下</span><h3>云端微展厅小样</h3><p>已完成双端适配与章节剧场</p></li>
+          <li><span>阶段 02 · 采集</span><h3>南北双线实地拍摄</h3><p>补齐无水印高清纪实图</p></li>
+          <li><span>阶段 03 · 归档</span><h3>口述史声像时间轴</h3><p>融入真实录音与方言字幕</p></li>
+          <li><span>阶段 04 · 呈现</span><h3>720云全景与结题答辩</h3><p>串联文旅路线与空间漫游</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <div>
+      <p>东南大学新生学院 2027 寒假社会实践 · 数字展示组选拔微任务小样</p>
+      <p>展厅主体与访谈源自团队素材包，部分展示配图选用无水印开源图库以提升展陈观感。</p>
+      <p>团队素材仅作内部选拔展示使用。
+        <button id="credit-toggle" aria-expanded="false" aria-controls="photo-credits">配图署名与授权 <svg><use href="#i-chevron"/></svg></button>
+      </p>
+      <div id="photo-credits" hidden>
+        <p>以下照片源自 Wikimedia Commons，展示版经过缩放、暖色调整与压缩，团圆饭另有裁切。各照片仍按 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> 共享。</p>
+        <ul>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Waist_drums_in_Ansai.jpg" target="_blank" rel="noopener noreferrer">黄土腰鼓 · Fanghong<svg><use href="#i-diagonal"/></svg></a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Jiaozi_GS_CN.jpg" target="_blank" rel="noopener noreferrer">团圆饺子 · Emcc83<svg><use href="#i-diagonal"/></svg></a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:A_Simply_CNY_Dinner_at_Chinese_New_Year_on_home.jpg" target="_blank" rel="noopener noreferrer">团圆丰筵 · Peachyeung316<svg><use href="#i-diagonal"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+    <a href="#guide" class="back-top">回到序厅 <svg><use href="#i-down"/></svg></a>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-inner">
+      <div class="lightbox-top"><p class="micro">年味拾影 <span id="lightbox-number"></span></p><button id="lightbox-close" class="icon-button" type="button" aria-label="关闭灯箱"><svg><use href="#i-close"/></svg></button></div>
+      <figure class="lightbox-figure">
+        <div id="lightbox-stage" class="lightbox-stage"><div class="lightbox-photo"><img id="lightbox-image" alt=""></div></div>
+        <figcaption class="lightbox-caption" aria-live="polite"><span id="lightbox-region" class="region"></span><h2 id="lightbox-title"></h2><p id="lightbox-description"></p><small id="lightbox-credit"></small></figcaption>
+      </figure>
+      <div class="lightbox-controls"><button id="lightbox-prev" class="icon-button" type="button" aria-label="上一张"><svg><use href="#i-left"/></svg></button><button id="lightbox-next" class="icon-button" type="button" aria-label="下一张"><svg><use href="#i-right"/></svg></button></div>
+    </div>
+  </div>
+  <div class="completion-toast" id="completion-toast" role="status" aria-live="polite">
+    <span class="stamp-art" aria-hidden="true">已阅</span><span>已阅 · 烟火年味游览圆满</span>
+  </div>
+  <div class="cursor" aria-hidden="true"><span></span></div>
+  <noscript>启用 JavaScript 后可拖动对比卷轴、切换访谈和体验集章。</noscript>
+</body>
+</html>
